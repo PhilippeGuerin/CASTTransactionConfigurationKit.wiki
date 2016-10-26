@@ -8,7 +8,8 @@ On Java, new a free definition to list the element to share with me if you want 
 * Step 2: Right click on the list and select “Copy all content”
 * Step 3: Send this list to me, I will send you back a new version of the extension.
 
-### Configuration available for 8.2.0 Beta
+### Configuration available for 8.2.0 Beta: 
+Configuration under 8.2.0 Beta folder, will be matching the 8.1.x configuration until the release of the 8.2.0. Then configuration under 8.1.x will no longer evolve like the other 8.0.x and 7.3.x did. Only one configuration will continue to evolve.
 
 ### New set of configuration: 
 * javax.naming
@@ -25,7 +26,7 @@ On Java, new a free definition to list the element to share with me if you want 
 * java.util.concurrent
 * javax.xml.transform
 
-# What this extension contains?
+## What this extension contains?
 
 ### Custom Entry Point by free definition:
 * Custom Entry Point ABAP Transaction not called by another ABAP Transaction (info)
@@ -230,68 +231,33 @@ On Java, new a free definition to list the element to share with me if you want 
 ### Exclusion by free definition:
 * Custom Exclusion DB2 System Tables
 
+## In what situation should you install this extension?
+This Kit represent an intermediate stage of CAST methodology or technology, not yet in the product, not yet in the official documentation, not yet in the common practices. I do recommend to use systematically to operate CAST technology at best and serve our customers. This Kit has by definition a limited life-time: content of this Kit is supposed to move in standard product, in standard documentation, or in standard practices.
 
-# In what situation should you install this extension?
+## Transaction Configuration Kit Support versions
+Some configuration are available in this extension for:
+* CAST AIP 7.3.x
+* CAST AIP 8.0.x
+* CAST AIP 8.1.x
+* CAST AIP 8.2.0 Beta
 
-# _Your Extension_ Support versions
-if you technology has released several versions it is important to describe which versions are supported
-
-# Function Point, Quality and Sizing support
+## Function Point, Quality and Sizing support
 
 This extension provides the following support:
+   * Function Points (transactions): a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
+   * Quality and Sizing: a green tick indicates that CAST can measure size and that a minimum set of Quality Rules exist
 
-   *  Function Points (transactions): a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
-*     Quality and Sizing: a green tick indicates that CAST can measure size and that a minimum set of Quality Rules exist
+## CAST AIP compatibility
 
+### This extension is compatible with:
+CAST AIP >7.3.x to CAST AIP 8.2
 
-# CAST AIP compatibility
+### Supported DBMS servers
+All DBMS available for CAST AIP 
 
-This extension is compatible with:
-
-# Supported DBMS servers
-
-This extension is compatible with the following DBMS servers:
-* Server 1
-* Server 2
-* Server 3
-
-
-# Prerequisites
-* list of the prerequisite  for the extension
-
-
-# Bug Fix List
-* link to the bug fix list comared with the previous versions
+## Bug Fix List
+* None so far
 
 # Download and installation instructions
 
 Please see:  [Extension Link Installation](http://doc.castsoftware.com/display/DOCEXT/Extension+download+and+installation)
-
-
-# Packaging, delivering and analyzing your source code
- Decribe the steps to package, install and analyse your source code.
-
-
-# What results can you expect?
-
-## Objects
-
-List the objects that can be seen in enlighten.
-
-## Links
-
-List the links created that can be seen in enlighten.
-
-## Quality rules
-
-List of the quality rules provided by the extension
-
-
-# Limitations
-
-In this section we list the most significant functional limitations that may affect the analysis of applications using Entity Framework:
-
-* Limitation 1
-* Limitation 2
-
-
