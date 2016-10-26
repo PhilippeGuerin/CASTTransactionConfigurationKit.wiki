@@ -258,6 +258,6 @@ All DBMS available for CAST AIP
 ## Bug Fix List
 * None so far
 
-# Download and installation instructions
+## Download and installation instructions
 
 Please see:  [Extension Link Installation](http://doc.castsoftware.com/display/DOCEXT/Extension+download+and+installation)
