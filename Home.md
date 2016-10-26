@@ -4,11 +4,26 @@ This kit contains basic set of activities which are recommended for the transact
 ## What is new in this kit? 
 
 On Java, new a free definition to list the element to share with me if you want to have new setup named Custom End Point Application Specific. 
-o	Step 1: Right click on the one which is on the left in the below picture and run “Generic Set”
-o	Step 2: Right click on the list and select “Copy all content”
-o	Step 3: Send this list to me, I will send you back a new version of the extension.
+* Step 1: Right click on the one which is on the left in the below picture and run “Generic Set”
+* Step 2: Right click on the list and select “Copy all content”
+* Step 3: Send this list to me, I will send you back a new version of the extension.
 
+### Configuration available for 8.2.0 Beta
 
+### New set of configuration: 
+* javax.naming
+* java.util.Properties
+* org.xml.sax
+* javax.security
+* javax.xml.parsers
+* javax.xml.bind
+
+### Enhanced set of configuration: 
+* java.sql
+* java.io
+* java.util.queue
+* java.util.concurrent
+* javax.xml.transform
 
 # In what situation should you install this extension?
 
