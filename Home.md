@@ -1,6 +1,15 @@
 # Transaction Configuration Kit, v1.7.10
 This kit contains basic set of activities which are recommended for the transaction configuration phase. This kit is a starter kit and it is not self-sufficient. 
 
+## What is new in this kit? 
+
+On Java, new a free definition to list the element to share with me if you want to have new setup named Custom End Point Application Specific. 
+o	Step 1: Right click on the one which is on the left in the below picture and run “Generic Set”
+o	Step 2: Right click on the list and select “Copy all content”
+o	Step 3: Send this list to me, I will send you back a new version of the extension.
+
+
+
 # In what situation should you install this extension?
 
 # _Your Extension_ Support versions
