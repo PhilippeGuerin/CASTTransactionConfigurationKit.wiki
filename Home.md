@@ -1,4 +1,4 @@
-# Transaction Configuration Kit, v1.7.12
+# Transaction Configuration Kit, v1.7.13
 This kit contains basic set of activities which are recommended for the transaction configuration phase. This kit is a starter kit and it is not self-sufficient. 
 
 ## What is new in this kit? 
