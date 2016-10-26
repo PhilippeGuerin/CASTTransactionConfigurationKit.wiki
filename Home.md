@@ -1,6 +1,6 @@
 # Transaction Configuration Kit, v1.7.10
 This kit contains basic set of activities which are recommended for the transaction configuration phase. This kit is a starter kit and it is not self-sufficient. 
-![](https://photos.google.com/share/AF1QipO55ORTstURMlAW5Pc1XLTONstzMgCV5FxwziCekf3NzK2d6XosjopVIs_Uo8AOzQ/photo/AF1QipNX-ifgPXzcBtlXq0M1-QgPR3wUORG5byyuz_Y?key=WlRlTnpoOTdLcHVNbU1TUXFNWUR4TFRHUnJ5OE9R)
+![](https://goo.gl/photos/WznMf8URGzWuiJ3AA)
 ## What is new in this kit? 
 
 On Java, new a free definition to list the element to share with me if you want to have new setup named Custom End Point Application Specific. 
