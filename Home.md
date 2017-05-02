@@ -1,15 +1,12 @@
-# Transaction Configuration Kit, v1.8.0
+# Transaction Configuration Kit, v1.8.2
 This kit contains basic set of activities which are recommended for the transaction configuration phase. This kit is a starter kit and it is not self-sufficient. 
 
 ## What is new in this kit? 
 
-On Java, new a free definition to list the element to share with me if you want to have new setup named Custom End Point Application Specific. 
-* Step 1: Right click on the one which is on the left in the below picture and run “Generic Set”
-* Step 2: Right click on the list and select “Copy all content”
-* Step 3: Send this list to me, I will send you back a new version of the extension.
+* Addon to register the extension via Servman
 
-### Configuration available for 8.2.0 Beta: 
-Configuration under 8.2.0 Beta folder, will be matching the 8.1.x configuration until the release of the 8.2.0. Then configuration under 8.1.x will no longer evolve like the other 8.0.x and 7.3.x did. Only one configuration will continue to evolve.
+### Configuration available for 8.2.x: 
+Configuration under 8.2.x folder, will be matching the 8.1.x configuration until the release of the 8.2.0. Then configuration under 8.1.x will no longer evolve like the other 8.0.x and 7.3.x did. Only one configuration will continue to evolve.
 
 ### New set of configuration: 
 * javax.naming
