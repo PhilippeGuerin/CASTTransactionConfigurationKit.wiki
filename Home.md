@@ -1,4 +1,4 @@
-# Transaction Configuration Kit, v1.8.2
+# Transaction Configuration Kit, v1.9.0
 This kit contains basic set of activities which are recommended for the transaction configuration phase. This kit is a starter kit and it is not self-sufficient. 
 
 ## What is new in this kit? 
@@ -8,20 +8,47 @@ This kit contains basic set of activities which are recommended for the transact
 ### Configuration available for 8.2.x: 
 Configuration under 8.2.x folder, will be matching the 8.1.x configuration until the release of the 8.2.0. Then configuration under 8.1.x will no longer evolve like the other 8.0.x and 7.3.x did. Only one configuration will continue to evolve.
 
-### New set of configuration: 
-* javax.naming
-* java.util.Properties
-* org.xml.sax
-* javax.security
-* javax.xml.parsers
-* javax.xml.bind
+### Replacement of the definition by type in free definition for the default technology: 
 
-### Enhanced set of configuration: 
-* java.sql
-* java.io
-* java.util.queue
-* java.util.concurrent
-* javax.xml.transform
+* AngularJS, 
+* BusinessObject, 
+* Delphi, 
+* DotNetSilverlight, 
+* DotNetWCF, 
+* DotNetWPF, 
+* DotNet, 
+* HTML5, 
+* IOS, 
+* JEE, 
+* JQuery, 
+* Mainframe, 
+* Natural, 
+* OracleFormsOracleReports
+* PowerBuilder, 
+* Python, 
+* RDL, 
+* Sapui, 
+* SAP, 
+* SQR, 
+* Teradata, 
+* Tibco, 
+* Web, 
+* XPDL.
+
+Add-on for the following technologies: 
+* Addon_.Net, 
+* Addon_ABAP, 
+* Addon_DB2, 
+* Addon_EGL, 
+* Addon_FLEX, 
+* Addon_Java, 
+* Addon_Mainframe, 
+* Addon_PHP, 
+* Addon_PL1, 
+* Addon_RPG, 
+* Addon_SHELL.
+
+### Also a merged of all config into AllTransactionSetup
 
 ## What this extension contains?
 
@@ -236,7 +263,7 @@ Some configuration are available in this extension for:
 * CAST AIP 7.3.x
 * CAST AIP 8.0.x
 * CAST AIP 8.1.x
-* CAST AIP 8.2.0 Beta
+* CAST AIP 8.2.x
 
 ## Function Point, Quality and Sizing support
 
