@@ -48,7 +48,7 @@ Add-on for the following technologies:
 * Addon_RPG, 
 * Addon_SHELL.
 
-### Also a merged of all config into AllTransactionSetup
+### Also a merged file of all config into AllTransactionSetup.TCCSetup
 
 ## What this extension contains?
 
