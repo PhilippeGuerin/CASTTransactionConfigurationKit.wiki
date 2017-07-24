@@ -1,54 +1,10 @@
-# Transaction Configuration Kit, v1.9.0
+# Transaction Configuration Kit, v2.0
 This kit contains basic set of activities which are recommended for the transaction configuration phase. This kit is a starter kit and it is not self-sufficient. 
 
 ## What is new in this kit? 
 
-* Addon to register the extension via Servman
-
-### Configuration available for 8.2.x: 
-Configuration under 8.2.x folder, will be matching the 8.1.x configuration until the release of the 8.2.0. Then configuration under 8.1.x will no longer evolve like the other 8.0.x and 7.3.x did. Only one configuration will continue to evolve.
-
-### Replacement of the definition by type in free definition for the default technology: 
-
-* AngularJS, 
-* BusinessObject, 
-* Delphi, 
-* DotNetSilverlight, 
-* DotNetWCF, 
-* DotNetWPF, 
-* DotNet, 
-* HTML5, 
-* IOS, 
-* JEE, 
-* JQuery, 
-* Mainframe, 
-* Natural, 
-* OracleFormsOracleReports
-* PowerBuilder, 
-* Python, 
-* RDL, 
-* Sapui, 
-* SAP, 
-* SQR, 
-* Teradata, 
-* Tibco, 
-* Web, 
-* XPDL.
-
-Add-on for the following technologies: 
-* Addon_.Net, 
-* Addon_ABAP, 
-* Addon_DB2, 
-* Addon_EGL, 
-* Addon_FLEX, 
-* Addon_Java, 
-* Addon_Mainframe, 
-* Addon_PHP, 
-* Addon_PL1, 
-* Addon_RPG, 
-* Addon_SHELL.
-
-### Also a merged file of all config into AllTransactionSetup.TCCSetup
+* Custom Exclusion Oracle System Tables
+* Custom Exclusion Quest Tables
 
 ## What this extension contains?
 
@@ -254,6 +210,8 @@ Add-on for the following technologies:
 
 ### Exclusion by free definition:
 * Custom Exclusion DB2 System Tables
+* Custom Exclusion Oracle System Tables (Added Since 2.0)
+* Custom Exclusion Quest Tables (Added Since 2.0)
 
 ## In what situation should you install this extension?
 This Kit represent an intermediate stage of CAST methodology or technology, not yet in the product, not yet in the official documentation, not yet in the common practices. I do recommend to use systematically to operate CAST technology at best and serve our customers. This Kit has by definition a limited life-time: content of this Kit is supposed to move in standard product, in standard documentation, or in standard practices.
