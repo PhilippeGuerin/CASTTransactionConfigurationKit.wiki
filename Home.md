@@ -5,6 +5,8 @@ This kit contains basic set of activities which are recommended for the transact
 
 * Custom Exclusion Oracle System Tables
 * Custom Exclusion Quest Tables
+* HTML5 addon
+* SAP
 
 ## What this extension contains?
 
