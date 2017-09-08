@@ -1,15 +1,17 @@
-# Transaction Configuration Kit, v1.9.1
+# Transaction Configuration Kit, v1.9.5
 This kit contains basic set of activities which are recommended for the transaction configuration phase. This kit is a starter kit and it is not self-sufficient. 
 
 ## What is new in this kit? 
+
+Addon for Python, C, C++, JQuery, NodeJS, JaxRS, AngularJS, IOS, HTML5, Oracle Report, SAPUI5, SpringMVC
+
+
+## What this extension contains?
 
 * Custom Exclusion Oracle System Tables
 * Custom Exclusion Quest Tables
 * HTML5 addon
 * SAP
-
-## What this extension contains?
-
 ### Custom Entry Point by free definition:
 * Custom Entry Point ABAP Transaction not called by another ABAP Transaction (info)
 * Custom Entry Point PHP files
