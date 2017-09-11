@@ -1,9 +1,11 @@
-# Transaction Configuration Kit, v1.9.5
+# Transaction Configuration Kit, v1.9.6
 This kit contains basic set of activities which are recommended for the transaction configuration phase. This kit is a starter kit and it is not self-sufficient. 
 
 IT IS RECOMMENDED TO IMPORT THE AllTransactionSetup_8.2.x_v08.TCCSetup and drop the rules highlighted in purple or not relevant for you. This is to ensure you have the latest and greatest setup. 
 
 ## What is new in this kit? 
+
+Enhancement on Python / HTML5 / C++
 
 Addon for Python, C, C++, JQuery, NodeJS, JaxRS, AngularJS, IOS, HTML5, Oracle Report, SAPUI5, SpringMVC
 
